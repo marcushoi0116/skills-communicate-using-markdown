@@ -1,6 +1,7 @@
 # Daily Learning
 
 ## Morning Planning
+
 <img alt="Cloudy morning" src="https://octedex.github.com/images/cloud.jpg" width="100" align="right">
 
 - [ ] Check out the [GitHub blog](https://github.blog/) for topic ideas.
